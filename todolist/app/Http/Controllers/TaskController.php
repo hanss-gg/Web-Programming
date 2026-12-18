@@ -18,7 +18,6 @@ class TaskController extends Controller
 
     public function store(Request $request): RedirectResponse
     {
-        // Status tugas baru mengikuti nilai default di database.
         Task::create($this->validateTask($request));
 
         return redirect()->route('tasks.index')->with('success', 'Tugas berhasil ditambahkan.');
