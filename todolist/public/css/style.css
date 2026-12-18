@@ -1,0 +1,57 @@
+:root {
+    color-scheme: light;
+}
+
+main.container {
+    max-width: 540px;
+    padding: 12px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 11px;
+    font-weight: 600;
+}
+
+.card-body {
+    gap: 0;
+}
+
+.card-body .h6 {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.table {
+    --bs-table-cell-vertical-align: middle;
+}
+
+tbody th, tbody td:nth-child(2) {
+    overflow-wrap: anywhere;
+    min-width: 6rem;
+}
+
+.edit h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.edit .card-body {
+    gap: 2px;
+}
+
+.btn-outline {
+    --bs-btn-border-color: color-mix(in srgb, var(--bs-theme-fg) 60%, white);
+}
+
+.form-control, .card, .table {
+    --bs-border-color: #cbd1d6;
+}
